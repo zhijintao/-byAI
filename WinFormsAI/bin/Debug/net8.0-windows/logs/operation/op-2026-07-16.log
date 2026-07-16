@@ -1,0 +1,2225 @@
+2026-07-16 11:44:34.3829 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 11:44:34.4107 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 11:44:34.7380 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 11:44:34.9491 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 11:44:34.9632 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 11:44:34.9804 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 11:44:34.9959 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 11:44:35.0237 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 11:44:35.0562 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 11:44:35.0774 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 11:44:35.0962 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 11:44:35.1154 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 11:44:35.1342 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 11:44:35.1506 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 11:44:35.1673 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 11:44:35.1821 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 11:44:35.1992 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 11:44:35.3827 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 11:44:37.3625 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 11:44:37.3625 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 11:44:37.7246 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 11:44:38.2427 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 13:25:21.4631 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:25:21.4866 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:25:21.8209 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:25:22.0378 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:25:22.0495 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:25:22.0613 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:25:22.0757 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:25:22.0998 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:25:22.1195 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:25:22.1324 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:25:22.1324 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:25:22.1609 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:25:22.1730 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:25:22.1870 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:25:22.1987 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:25:22.1987 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:25:22.2211 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:25:22.3642 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:25:24.3011 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 13:25:24.3011 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 13:25:24.6698 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 13:25:25.1350 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 13:27:22.1718 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 13:43:12.3570 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:43:12.3705 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:43:12.8309 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:43:13.1528 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:43:13.1673 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:43:13.1796 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:43:13.1796 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:43:13.2170 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:43:13.2349 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:43:13.2462 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:43:13.2462 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:43:13.2707 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:43:13.2837 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:43:13.2953 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:43:13.3062 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:43:13.3062 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:43:13.3581 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:43:13.5458 |  INFO | Operation | 1 | [DB] 种子数据：模拟报警记录已插入。 
+2026-07-16 13:43:13.5749 |  INFO | Operation | 1 | [DB] 种子数据：模拟配方数据已插入。 
+2026-07-16 13:43:13.5749 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:43:15.3341 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 13:43:15.3341 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 13:43:15.7028 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 13:43:16.1242 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 13:48:15.2938 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:48:15.3076 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:48:15.4709 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:48:15.6437 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:48:15.6586 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:48:15.6681 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:48:15.6681 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:48:15.7017 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:48:15.7205 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:48:15.7295 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:48:15.7295 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:48:15.7483 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:48:15.7578 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:48:15.7578 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:48:15.7816 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:48:15.7908 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:48:15.8199 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:48:15.9406 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:50:08.9329 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:50:08.9329 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:50:09.1158 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:50:09.2882 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:50:09.2974 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:50:09.3071 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:50:09.3348 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:50:09.3578 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:50:09.3738 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:50:09.3883 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:50:09.3990 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:50:09.3990 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:50:09.4171 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:50:09.4171 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:50:09.4355 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:50:09.4492 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:50:09.4614 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:50:09.5807 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:50:47.4984 |  INFO | Operation | 1 | [启动] 用户取消登录，程序退出。 
+2026-07-16 13:50:57.9013 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:50:57.9138 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:50:58.3037 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:50:58.5232 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:50:58.5348 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:50:58.5450 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:50:58.5573 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:50:58.5837 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:50:58.6028 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:50:58.6028 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:50:58.6291 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:50:58.6390 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:50:58.6488 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:50:58.6488 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:50:58.6723 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:50:58.6890 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:50:58.7029 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:50:58.8734 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:51:00.5530 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 13:51:00.5530 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 13:51:00.9133 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 13:51:01.2894 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 13:53:09.3800 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 13:53:28.1696 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:53:28.1835 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:53:28.7125 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:53:29.0181 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:53:29.0293 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:53:29.0419 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:53:29.0555 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:53:29.0808 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:53:29.1052 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:53:29.1173 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:53:29.1173 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:53:29.1426 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:53:29.1543 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:53:29.1543 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:53:29.1763 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:53:29.1873 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:53:29.2038 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:53:29.3583 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:53:31.3478 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 13:53:31.3478 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 13:53:31.7114 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 13:53:32.2728 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 13:55:23.2009 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 13:55:23.2227 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 13:55:23.5621 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 13:55:23.7929 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 13:55:23.7929 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 13:55:23.8141 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 13:55:23.8290 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 13:55:23.8566 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 13:55:23.8783 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 13:55:23.8892 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 13:55:23.9026 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 13:55:23.9154 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 13:55:23.9154 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 13:55:23.9397 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 13:55:23.9532 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 13:55:23.9649 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 13:55:23.9775 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 13:55:24.1184 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 13:55:25.6372 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 13:55:25.6372 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 13:55:25.9975 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 13:55:26.4454 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:02:21.8710 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:02:21.8710 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:02:22.0417 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:02:22.2358 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:02:22.2758 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:02:22.2758 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:02:22.3038 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:02:22.3288 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:02:22.3464 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:02:22.3564 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:02:22.3685 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:02:22.3685 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:02:22.3879 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:02:22.3991 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:02:22.3991 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:02:22.4174 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:02:22.4174 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:02:22.5415 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:02:46.8853 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:02:46.8853 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:02:47.2687 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:02:47.5927 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:03:42.4450 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 14:03:46.8687 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:03:46.8910 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:03:47.2824 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:03:47.5182 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:03:47.5298 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:03:47.5419 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:03:47.5552 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:03:47.5855 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:03:47.6061 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:03:47.6180 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:03:47.6333 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:03:47.6333 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:03:47.6563 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:03:47.6669 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:03:47.6669 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:03:47.6900 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:03:47.7042 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:03:47.8598 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:03:49.4021 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:03:49.4021 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:03:49.7569 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:03:50.1895 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:05:09.7900 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:05:09.8125 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:05:10.1536 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:05:10.3707 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:05:10.3707 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:05:10.3914 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:05:10.4053 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:05:10.4300 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:05:10.4505 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:05:10.4612 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:05:10.4612 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:05:10.5066 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:05:10.5179 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:05:10.5283 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:05:10.5395 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:05:10.5395 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:05:10.5627 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:05:10.7168 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:05:12.3471 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:05:12.3471 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:05:12.7184 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:05:15.1677 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:06:15.1794 |  INFO | Operation | 1 | [看板] 模拟报警触发: PRESS_LOW 
+2026-07-16 14:06:54.1855 |  INFO | Operation | 1 | [看板] 模拟报警触发: EMERGENCY 
+2026-07-16 14:07:48.0194 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 14:07:56.9292 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:07:56.9517 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:07:57.3108 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:07:57.5461 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:07:57.5578 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:07:57.5707 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:07:57.5861 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:07:57.6146 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:07:57.6369 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:07:57.6500 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:07:57.6643 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:07:57.6643 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:07:57.6862 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:07:57.6994 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:07:57.7135 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:07:57.7263 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:07:57.7445 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:07:57.8974 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:07:59.5806 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:07:59.5806 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:07:59.9470 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:08:00.3708 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:08:07.6320 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 14:15:18.3996 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:15:18.3996 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:15:18.5867 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:15:18.7641 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:15:18.7754 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:15:18.7754 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:15:18.7971 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:15:18.8155 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:15:18.8380 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:15:18.8380 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:15:18.8596 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:15:18.8695 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:15:18.8832 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:15:18.8832 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:15:18.9035 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:15:18.9150 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:15:18.9322 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:15:19.0785 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:26:57.0838 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:26:57.0838 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:26:57.4230 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:26:57.8833 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:30:11.2971 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 14:35:28.0043 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:35:28.0175 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:35:28.5211 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:35:28.8083 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:35:28.8254 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:35:28.8388 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:35:28.8520 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:35:28.8768 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:35:28.8936 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:35:28.9054 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:35:28.9191 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:35:28.9191 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:35:28.9446 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:35:28.9560 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:35:28.9687 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:35:28.9787 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:35:28.9787 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:35:29.1238 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:35:33.1706 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:35:33.1706 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:35:33.5527 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:35:33.9644 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:46:06.0096 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:46:06.0255 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:46:06.1937 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:46:06.4030 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:46:06.4458 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:46:06.4458 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:46:06.4724 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:46:06.4960 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:46:06.5169 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:46:06.5304 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:46:06.5432 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:46:06.5594 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:46:06.5716 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:46:06.5716 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:46:06.5944 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:46:06.6061 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:46:06.6179 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:46:06.7437 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:46:33.0490 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:46:33.0490 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:46:33.4173 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:46:33.7164 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:46:56.9371 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 14:52:58.1367 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:52:58.1495 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:52:58.3282 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:52:58.5089 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:52:58.5089 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:52:58.5306 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:52:58.5478 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:52:58.5697 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:52:58.5916 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:52:58.6027 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:52:58.6169 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:52:58.6169 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:52:58.6382 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:52:58.6499 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:52:58.6499 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:52:58.6729 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:52:58.6856 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:52:58.8128 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:53:33.3527 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:53:33.3527 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:53:33.7060 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:53:34.5250 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 14:53:46.7797 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 14:53:53.9774 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:53:53.9774 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:53:54.3684 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:53:54.5978 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:53:54.6255 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:53:54.6385 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:53:54.6534 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:53:54.6803 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:53:54.7038 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:53:54.7160 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:53:54.7281 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:53:54.7281 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:53:54.7529 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:53:54.7663 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:53:54.7776 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:53:54.7894 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:53:54.7894 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:53:54.9637 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:53:56.9906 |  INFO | Operation | 1 | [启动] 用户取消登录，程序退出。 
+2026-07-16 14:55:16.4227 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 14:55:16.4366 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 14:55:16.7846 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 14:55:17.0121 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 14:55:17.0229 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 14:55:17.0229 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 14:55:17.0475 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 14:55:17.0735 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 14:55:17.0996 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 14:55:17.1133 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 14:55:17.1242 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 14:55:17.1363 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 14:55:17.1505 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 14:55:17.1505 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 14:55:17.1748 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 14:55:17.1951 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 14:55:17.2068 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 14:55:17.3681 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 14:55:18.8431 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 14:55:18.8431 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 14:55:19.2097 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 14:55:20.0966 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:07:02.1044 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:07:02.1201 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:07:02.2997 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:07:02.4813 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:07:02.4937 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:07:02.4937 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:07:02.5184 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:07:02.5401 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:07:02.5596 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:07:02.5882 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:07:02.5882 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:07:02.6120 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:07:02.6266 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:07:02.6368 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:07:02.6368 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:07:02.6554 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:07:02.6666 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:07:02.7991 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:07:31.6980 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 15:07:31.6980 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 15:07:32.0574 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 15:07:32.8255 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:11:15.1365 |  INFO | Operation | 1 | [报警] 确认报警 ids=[7,6,1] 
+2026-07-16 15:13:19.2512 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 15:20:51.2736 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:20:51.2980 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:20:51.6484 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:20:51.8929 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:20:51.9069 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:20:51.9194 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:20:51.9366 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:20:51.9682 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:20:51.9933 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:20:52.0077 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:20:52.0077 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:20:52.0378 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:20:52.0513 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:20:52.0638 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:20:52.0774 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:20:52.0900 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:20:52.1049 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:20:52.2735 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:20:55.8186 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 15:20:55.8200 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 15:20:56.1874 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 15:20:57.1554 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:24:30.7045 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:24:30.7196 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:24:30.8934 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:24:31.0736 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:24:31.0736 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:24:31.0970 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:24:31.1086 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:24:31.1347 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:24:31.1527 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:24:31.1527 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:24:31.1751 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:24:31.1885 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:24:31.2011 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:24:31.2126 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:24:31.2126 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:24:31.2358 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:24:31.2467 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:24:31.3664 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:25:06.9612 |  INFO | Operation | 1 | [启动] 用户取消登录，程序退出。 
+2026-07-16 15:25:09.9639 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:25:09.9790 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:25:10.3276 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:25:10.5911 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:25:10.6024 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:25:10.6024 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:25:10.6274 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:25:10.6534 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:25:10.6754 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:25:10.6892 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:25:10.7005 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:25:10.7114 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:25:10.7114 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:25:10.7353 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:25:10.7458 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:25:10.7458 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:25:10.7702 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:25:10.9350 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:25:12.6009 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 15:25:12.6009 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 15:25:12.9610 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 15:25:13.7709 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:25:55.3357 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 15:34:07.0720 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:34:07.0857 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:34:07.4640 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:34:07.6954 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:34:07.6954 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:34:07.7181 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:34:07.7312 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:34:07.7586 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:34:07.7807 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:34:07.7918 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:34:07.7918 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:34:07.8168 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:34:07.8286 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:34:07.8393 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:34:07.8534 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:34:07.8534 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:34:07.8781 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:34:08.0312 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:34:16.9951 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:34:17.0182 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:34:17.3480 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:34:17.7030 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:34:17.7172 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:34:17.7426 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:34:17.7601 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:34:17.7837 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:34:17.8037 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:34:17.8156 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:34:17.8287 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:34:17.8409 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:34:17.8526 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:34:17.8526 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:34:17.8761 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:34:17.8902 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:34:17.9044 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:34:18.0717 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:34:19.5084 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 15:34:19.5084 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 15:34:19.8760 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 15:34:20.7346 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:37:16.8248 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:37:16.8377 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:37:17.1988 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:37:17.4118 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:37:17.4250 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:37:17.4381 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:37:17.4525 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:37:17.4783 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:37:17.5014 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:37:17.5146 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:37:17.5286 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:37:17.5413 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:37:17.5413 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:37:17.5655 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:37:17.5796 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:37:17.5917 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:37:17.6047 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:37:17.7600 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:37:19.4055 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 15:37:19.4055 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 15:37:19.7559 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 15:37:20.4411 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:53:30.7900 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 15:53:30.8137 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 15:53:31.1661 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 15:53:31.3773 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 15:53:31.3956 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 15:53:31.4066 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 15:53:31.4210 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 15:53:31.4461 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 15:53:31.4691 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 15:53:31.4819 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 15:53:31.4951 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 15:53:31.4951 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 15:53:31.5196 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 15:53:31.5324 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 15:53:31.5456 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 15:53:31.5584 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 15:53:31.5759 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 15:53:31.7351 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 15:53:33.8693 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 15:53:33.8693 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 15:53:34.2202 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 15:53:35.1152 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 15:56:26.3855 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 16:02:17.3046 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 16:02:17.3321 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 16:02:17.7115 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 16:02:17.9260 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 16:02:17.9640 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 16:02:17.9778 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 16:02:17.9961 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 16:02:18.0269 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 16:02:18.0492 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 16:02:18.0615 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 16:02:18.0751 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 16:02:18.0908 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 16:02:18.1042 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 16:02:18.1191 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 16:02:18.1191 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 16:02:18.1436 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 16:02:18.1603 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 16:02:18.3296 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 16:02:19.8865 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 16:02:19.8865 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 16:02:20.2268 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 16:02:20.9981 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 16:07:57.3424 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 16:07:57.3594 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 16:07:57.7172 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 16:07:57.9582 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 16:07:57.9707 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 16:07:57.9829 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 16:07:57.9964 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 16:07:58.0249 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 16:07:58.0506 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 16:07:58.0650 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 16:07:58.0762 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 16:07:58.0897 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 16:07:58.0897 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 16:07:58.1147 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 16:07:58.1259 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 16:07:58.1372 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 16:07:58.1372 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 16:07:58.2914 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 16:07:59.6598 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 16:07:59.6598 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 16:08:00.0134 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 16:08:00.7877 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 16:09:26.0461 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 16:09:26.0590 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 16:09:26.4177 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 16:09:26.6252 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 16:09:26.6383 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 16:09:26.6517 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 16:09:26.6668 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 16:09:26.6972 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 16:09:26.7209 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 16:09:26.7333 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 16:09:26.7476 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 16:09:26.7626 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 16:09:26.7766 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 16:09:26.7898 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 16:09:26.7898 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 16:09:26.8157 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 16:09:26.8303 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 16:09:26.9873 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 16:09:28.2716 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 16:09:28.2716 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 16:09:28.6248 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 16:09:29.3971 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 16:10:43.3524 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 16:10:43.3524 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 16:10:43.6823 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 16:10:43.9211 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 16:10:43.9346 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 16:10:43.9489 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 16:10:43.9660 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 16:10:44.0025 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 16:10:44.0316 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 16:10:44.0460 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 16:10:44.0602 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 16:10:44.0740 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 16:10:44.0857 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 16:10:44.0857 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 16:10:44.1105 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 16:10:44.1234 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 16:10:44.1377 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 16:10:44.2953 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 16:10:45.5547 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 16:10:45.5547 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 16:10:45.9005 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 16:10:46.6014 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 16:12:32.1131 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 16:12:32.1266 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 16:12:32.4939 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 16:12:32.6971 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 16:12:32.6971 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 16:12:32.7208 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 16:12:32.7329 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 16:12:32.7583 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 16:12:32.7802 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 16:12:32.7922 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 16:12:32.8043 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 16:12:32.8043 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 16:12:32.8276 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 16:12:32.8411 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 16:12:32.8531 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 16:12:32.8531 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 16:12:32.8738 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 16:12:33.0259 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 16:12:34.3330 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 16:12:34.3330 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 16:12:34.7053 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 16:12:35.4356 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 16:13:16.1478 |  INFO | Operation | 1 | [报警] 修改报警定义 id=3 
+2026-07-16 16:13:17.9387 |  INFO | Operation | 1 | [报警] 修改报警定义 id=2 
+2026-07-16 16:46:34.3723 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 16:46:34.4003 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 16:46:34.7455 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 16:46:35.0303 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 16:46:35.0499 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 16:46:35.0638 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 16:46:35.0809 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 16:46:35.1216 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 16:46:35.1533 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 16:46:35.1689 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 16:46:35.1849 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 16:46:35.2018 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 16:46:35.2153 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 16:46:35.2262 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 16:46:35.2262 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 16:46:35.2584 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 16:46:35.2802 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 16:46:35.4751 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 16:46:37.3978 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 16:46:37.3978 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 16:46:37.7889 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 16:46:38.6156 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 16:47:56.6232 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:47:58.6240 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:00.5862 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:02.5878 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:04.5924 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:06.6377 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:08.5910 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:10.5838 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:12.5869 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:14.5899 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:16.5940 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:18.5991 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:20.6003 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:22.5907 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:24.5999 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:26.5890 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:28.5784 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:30.5846 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:32.5836 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:34.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:36.5844 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:38.5957 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:40.5865 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:42.5870 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:44.5981 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:46.5873 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:48.5917 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:50.5987 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:52.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:54.6018 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:56.6043 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:48:58.5984 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:00.5965 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:02.5865 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:04.5837 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:06.6011 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:08.5900 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:10.5820 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:12.5891 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:14.5868 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:16.5863 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:18.5888 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:20.5847 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:22.5865 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:24.5847 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:26.5946 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:28.5841 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:30.5811 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:32.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:34.5992 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:36.5973 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:38.5952 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:40.5905 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:42.5876 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:44.5839 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:46.5882 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:48.5854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:50.5908 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:52.5852 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:54.5910 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:56.5884 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:49:58.5929 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:00.5940 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:02.5873 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:04.6474 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:06.5999 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:08.5980 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:10.6043 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:12.5964 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:14.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:16.6038 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:18.5894 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:20.5796 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:22.5877 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:24.5945 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:26.5846 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:28.5892 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:30.5929 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:32.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:34.6031 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:36.6007 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:38.5995 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:40.5917 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:42.5942 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:44.5894 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:46.6032 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:48.5914 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:50.5940 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:52.5916 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:54.5928 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:56.6000 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:50:58.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:00.5976 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:02.5918 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:04.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:06.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:08.5934 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:10.5967 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:12.5930 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:14.5935 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:16.5923 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:18.5900 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:20.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:22.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:24.5856 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:26.5920 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:28.5887 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:30.5933 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:32.5839 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:34.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:36.5800 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:38.5897 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:40.5902 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:42.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:44.5875 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:46.5836 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:48.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:50.5869 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:52.5854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:54.5914 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:56.5870 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:51:58.6003 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:00.5853 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:02.5854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:04.5852 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:06.5838 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:08.5977 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:10.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:12.5860 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:14.5871 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:16.5946 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:18.5885 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:20.5945 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:22.5899 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:24.5911 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:26.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:28.5897 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:30.5868 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:32.5961 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:34.5865 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:36.5976 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:38.5873 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:40.5829 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:42.5889 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:44.5829 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:46.5877 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:48.5866 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:50.5850 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:52.5769 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:54.5953 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:56.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:52:58.5960 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:00.5855 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:02.5863 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:04.5840 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:06.5860 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:08.5845 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:10.5825 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:12.5913 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:14.5858 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:16.5951 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:18.5841 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:20.5873 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:22.5889 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:24.5857 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:26.5840 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:28.5873 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:30.5857 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:32.5933 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:34.5938 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:36.5866 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:38.5943 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:40.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:42.5965 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:44.5866 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:46.5863 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:48.5891 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:50.5787 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:52.5884 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:54.5944 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:56.5919 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:53:58.5933 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:00.5911 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:02.5916 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:04.5946 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:06.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:08.5914 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:10.5967 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:12.5939 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:14.5933 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:16.5850 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:18.5834 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:20.5959 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:22.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:24.5946 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:26.5913 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:28.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:30.5788 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:32.5935 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:34.6001 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:36.5978 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:38.5869 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:40.5856 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:42.5964 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:44.5943 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:46.5926 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:48.5950 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:50.5931 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:52.5974 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:54.5960 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:56.5838 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:54:58.5838 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:00.5899 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:02.5886 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:04.5931 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:06.5811 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:08.5852 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:10.5832 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:12.5907 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:14.5899 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:16.5890 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:18.5950 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:20.6028 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:22.5990 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:24.5841 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:26.5888 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:28.6044 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:30.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:32.5833 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:34.5872 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:36.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:38.5896 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:40.5963 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:42.5801 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:44.5858 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:46.5835 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:48.5892 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:50.5913 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:52.5880 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:54.5915 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:56.5824 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:55:58.5900 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:00.5926 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:02.5896 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:04.5940 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:06.5827 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:08.5865 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:10.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:12.5887 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:14.5791 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:16.5889 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:18.5788 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:20.5856 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:22.5840 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:24.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:26.5808 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:28.6113 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:30.5977 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:32.7711 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:34.6016 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:36.6011 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:38.5871 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:40.5996 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:42.5957 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:44.5963 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:46.5901 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:48.5846 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:50.5856 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:52.5821 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:54.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:56.5813 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:56:58.5839 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:00.5871 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:02.5798 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:04.5892 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:06.5923 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:08.5779 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:10.5837 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:12.5939 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:14.5885 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:16.5987 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:18.5994 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:20.6063 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:22.5983 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:24.5816 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:26.5868 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:28.5905 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:30.5854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:32.5839 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:34.5820 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:36.5824 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:38.5939 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:40.5983 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:42.5822 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:44.5837 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:46.5983 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:48.5787 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:50.5914 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:52.5879 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:54.5914 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:56.5817 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:57:58.5905 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:00.5826 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:02.5842 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:04.5917 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:06.5875 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:08.5983 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:10.5999 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:12.5821 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:14.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:16.5939 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:18.5844 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:20.6004 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:22.5874 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:24.5933 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:26.5983 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:28.5898 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:30.5911 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:32.5897 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:34.5916 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:36.5945 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:38.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:40.5961 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:42.5960 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:44.5979 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:46.5888 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:48.5997 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:50.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:52.5981 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:54.5940 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:56.5907 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:58:58.6022 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:00.5814 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:02.6180 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:04.5936 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:06.5884 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:08.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:10.5893 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:12.5991 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:14.5926 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:16.5907 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:18.5884 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:20.5964 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:22.5914 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:24.5854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:26.5859 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:28.5900 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:30.5882 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:32.5859 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:34.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:36.5893 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:38.5953 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:40.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:42.5972 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:44.5951 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:46.5996 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:48.5953 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:50.6023 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:52.5883 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:54.5957 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:56.5980 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 16:59:58.6022 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:00.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:02.5936 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:04.5950 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:06.5830 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:08.5913 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:10.5971 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:12.5831 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:14.5921 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:16.5925 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:18.5858 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:20.5908 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:22.5916 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:24.5972 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:26.5976 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:28.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:30.5854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:32.5962 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:34.5891 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:36.5955 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:38.6017 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:40.5934 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:42.5872 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:44.5866 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:46.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:48.5906 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:50.6052 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:52.5939 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:54.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:56.5885 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:00:58.5837 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:00.5892 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:02.5947 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:04.6104 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:06.6002 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:08.5957 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:10.5921 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:12.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:14.5895 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:16.5959 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:18.5856 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:20.5905 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:22.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:24.5898 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:26.5937 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:28.5899 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:30.5999 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:32.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:34.6037 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:36.5975 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:38.5971 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:40.5953 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:42.5998 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:44.6126 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:46.5957 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:48.5910 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:50.5869 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:52.5955 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:54.5903 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:56.5884 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:01:58.5906 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:00.5963 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:02.5978 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:04.5995 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:06.5957 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:08.5943 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:10.5958 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:12.6051 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:14.6014 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:16.6081 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:18.6145 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:20.5997 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:22.6107 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:24.6056 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:26.6120 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:28.6126 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:30.6153 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:32.6121 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:34.6173 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:36.6162 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:38.5995 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:40.6140 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:42.6022 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:44.6068 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:46.6134 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:48.6068 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:50.6184 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:52.6122 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:54.6111 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:56.6193 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:02:58.6093 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:00.6052 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:02.6032 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:04.5975 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:06.6000 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:08.5973 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:10.6121 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:12.5999 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:14.6054 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:16.6015 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:18.6069 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:20.6052 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:22.6062 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:24.5968 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:26.6104 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:28.5985 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:30.6039 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:32.6027 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:34.6143 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:36.6102 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:38.5953 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:40.6006 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:42.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:44.6087 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:46.6031 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:48.5990 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:50.6061 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:52.6039 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:54.6064 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:56.6054 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:03:58.6104 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:00.6048 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:02.5965 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:04.6131 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:06.6091 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:08.5943 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:10.6036 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:12.6039 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:14.6052 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:16.5955 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:18.6045 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:20.6069 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:22.6069 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:24.5973 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:26.5973 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:28.6016 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:30.6089 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:32.6098 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:34.6026 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:36.5996 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:38.6110 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:40.6028 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:42.6074 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:44.5985 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:46.6018 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:48.5996 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:50.6096 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:52.6106 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:54.6007 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:56.6039 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:04:58.6066 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:00.6080 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:02.6021 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:04.6044 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:06.6102 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:08.5966 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:10.5971 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:12.6037 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:14.6080 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:16.6128 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:18.6020 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:20.6071 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:22.6002 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:24.5997 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:26.6035 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:28.6015 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:30.6027 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:32.6113 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:34.5988 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:36.6080 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:38.6028 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:40.6058 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:42.6061 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:44.6018 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:46.6055 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:48.6058 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:50.5980 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:52.6045 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:54.6043 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:56.6061 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:05:58.6076 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:00.5960 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:02.6024 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:04.6102 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:06.6048 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:08.6110 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:10.5966 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:12.5995 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:14.6118 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:16.5992 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:18.6024 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:20.6072 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:22.6007 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:24.6103 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:26.8391 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:28.6017 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:30.6036 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:32.6086 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:34.6001 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:36.5980 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:38.6030 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:40.6036 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:42.6106 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:44.6067 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:46.5961 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:48.5994 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:50.6064 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:52.5991 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:54.5975 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:56.5988 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:06:58.6149 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:00.5963 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:02.6003 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:04.5991 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:06.6052 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:08.6099 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:10.6011 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:12.6015 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:14.5982 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:16.5982 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:18.5998 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:20.6040 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:22.6121 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:24.6091 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:26.6092 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:28.6042 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:30.6027 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:32.6069 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:34.6074 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:36.5959 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:38.6082 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:40.5964 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:42.6063 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:44.6043 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:46.6137 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:48.6060 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:50.6006 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:52.6075 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:54.6045 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:56.6088 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:07:58.6045 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:00.5982 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:02.5969 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:04.6083 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:06.6089 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:08.5948 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:10.6100 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:12.5991 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:14.5995 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:16.5978 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:18.6023 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:20.6041 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:22.6067 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:24.6090 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:26.6130 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:28.6064 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:30.6046 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:32.6012 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:34.6011 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:36.6052 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:38.6020 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:40.6067 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:42.6109 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:44.5967 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:46.5956 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:48.6113 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:50.6018 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:52.5951 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:54.5953 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:56.5971 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:08:58.6112 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:00.5952 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:02.6124 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:04.6160 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:06.5989 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:08.6021 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:10.6071 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:12.5954 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:14.6072 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:16.6074 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:18.6009 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:20.6001 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:22.6073 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:24.6049 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:26.6076 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:28.6087 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:30.6095 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:32.6026 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:34.5952 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:36.6115 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:38.5982 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:40.6063 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:42.6032 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:44.6037 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:46.6080 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:48.6042 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:50.6035 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:52.6083 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:54.6075 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:56.5950 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:09:58.6090 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:00.6045 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:02.6113 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:04.6027 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:06.5973 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:08.6071 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:10.6034 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:12.6067 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:14.6061 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:16.6012 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:18.6047 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:20.6111 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:10:22.6076 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:12:17.3702 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 17:12:17.3932 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 17:12:17.7717 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 17:12:17.9930 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 17:12:17.9930 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 17:12:18.0188 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 17:12:18.0344 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 17:12:18.0582 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 17:12:18.0801 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 17:12:18.0942 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 17:12:18.1080 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 17:12:18.1236 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 17:12:18.1369 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 17:12:18.1499 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 17:12:18.1659 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 17:12:18.1659 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 17:12:18.1927 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 17:12:18.3469 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 17:12:20.0311 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 17:12:20.0311 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 17:12:20.3768 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 17:12:21.1042 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:12:21.1357 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 17:12:23.0671 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:12:25.0571 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:12:27.0618 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:16:57.3215 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 17:16:57.3501 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 17:16:57.7461 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 17:16:57.9839 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 17:16:57.9976 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 17:16:58.0114 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 17:16:58.0264 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 17:16:58.0532 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 17:16:58.0813 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 17:16:58.0941 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 17:16:58.1045 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 17:16:58.1177 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 17:16:58.1177 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 17:16:58.1474 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 17:16:58.1630 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 17:16:58.1821 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 17:16:58.1965 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 17:16:58.3800 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 17:17:00.8606 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 17:17:00.8606 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 17:17:01.1963 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 17:17:02.1170 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:02.1466 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 17:17:04.0810 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:06.0794 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:08.0854 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:10.0721 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:12.0686 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:14.0661 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:16.0697 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:18.0774 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:20.0671 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:22.0774 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:24.0832 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:26.0640 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:28.0721 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:30.0694 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:32.0690 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:34.0648 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:36.0652 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:17:37.0990 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 17:19:05.0899 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 17:19:05.1041 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 17:19:05.5076 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 17:19:05.7529 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 17:19:05.7651 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 17:19:05.7772 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 17:19:05.7905 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 17:19:05.8172 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 17:19:05.8418 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 17:19:05.8539 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 17:19:05.8679 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 17:19:05.8679 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 17:19:05.8970 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 17:19:05.9101 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 17:19:05.9270 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 17:19:05.9416 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 17:19:05.9537 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 17:19:06.1193 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 17:19:07.6333 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-16 17:19:07.6333 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-16 17:19:07.9686 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-16 17:19:08.7249 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:19:08.7476 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-16 17:19:10.6735 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:19:12.6743 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:19:14.6596 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:19:16.6641 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:21:18.3859 |  INFO | Operation | 1 | [用户] 新增用户 zjt id=2，默认密码 123456 
+2026-07-16 17:21:28.8417 |  INFO | Operation | 1 | [用户] 修改用户 id=2 
+2026-07-16 17:21:31.1805 |  INFO | Operation | 1 | [用户] 修改用户 id=2 
+2026-07-16 17:22:27.5915 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-16 17:23:14.6208 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-16 17:23:14.6345 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-16 17:23:15.0070 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-16 17:23:15.2195 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-16 17:23:15.2343 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-16 17:23:15.2525 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-16 17:23:15.2680 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-16 17:23:15.2898 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-16 17:23:15.3116 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-16 17:23:15.3258 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-16 17:23:15.3466 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-16 17:23:15.3694 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-16 17:23:15.3853 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-16 17:23:15.3853 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-16 17:23:15.4089 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-16 17:23:15.4246 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-16 17:23:15.4411 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-16 17:23:15.6039 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-16 17:23:19.4250 |  INFO | Operation | 1 | [权限] 用户 zjt(工程师) 加载权限 12 项。 
+2026-07-16 17:23:19.4250 |  INFO | Operation | 1 | [登录] 用户 zjt 登录成功 
+2026-07-16 17:23:19.7808 |  INFO | Operation | 1 | [启动] 用户 zjt 登录成功，进入主界面。 
+2026-07-16 17:23:20.6866 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:20.7172 |  INFO | Operation | 1 | [系统] 用户 zjt 进入主界面 
+2026-07-16 17:23:22.6460 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:24.6500 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:27.0266 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:28.8675 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:30.6496 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:32.6330 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:34.6341 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:36.6330 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:38.6410 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:40.6250 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:42.6253 |  WARN | Operation | 1 | [看板] 刷新异常: “-6036520”的值对于“Value”无效。“Value”应介于 'minimum' 和 'maximum' 之间。 (Parameter 'value')
+Actual value was -6036520. 
+2026-07-16 17:23:43.2986 |  INFO | Operation | 1 | [系统] 系统退出 

@@ -1,0 +1,94 @@
+2026-07-15 20:21:56.2908 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-15 20:21:56.3129 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-15 20:21:56.8468 | ERROR | Operation | 1 | [DB] 数据库初始化失败 
+MySqlConnector.MySqlException (0x80004005): Access denied for user 'root'@'localhost' (using password: YES)
+   at MySqlConnector.Core.ServerSession.ReceiveReplyAsync(IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 885
+   at MySqlConnector.Core.ServerSession.SendClearPasswordAsync(String password, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 735
+   at MySqlConnector.Core.ServerSession.SwitchAuthenticationAsync(ConnectionSettings cs, String password, PayloadData payload, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 704
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 532
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 427
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 432
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 109
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 142
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1056
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 556
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 518
+   at WinFormsAI.DbContext.DbInitializer.CreateDatabaseIfNotExists(String connectionString) in E:\CODE\WinFormsAI\WinFormsAI\DbContext\DbInitializer.cs:line 83
+   at WinFormsAI.DbContext.DbInitializer.Initialize(String connectionString, Boolean autoCreateTable) in E:\CODE\WinFormsAI\WinFormsAI\DbContext\DbInitializer.cs:line 42
+2026-07-15 20:21:56.9076 | ERROR | Operation | 1 | [启动] 数据库初始化失败，请检查连接串与 MySQL 服务。 
+2026-07-15 21:05:01.6547 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-15 21:05:01.6720 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-15 21:05:02.0440 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-15 21:05:02.3205 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-15 21:05:02.3509 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-15 21:05:02.3764 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-15 21:05:02.4027 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-15 21:05:02.4554 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-15 21:05:02.4861 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-15 21:05:02.5111 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-15 21:05:02.5397 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-15 21:05:02.5732 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-15 21:05:02.6024 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-15 21:05:02.6287 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-15 21:05:02.6534 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-15 21:05:02.6831 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-15 21:05:02.7091 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-15 21:05:02.8643 |  INFO | Operation | 1 | [DB] 种子数据：3 个角色已插入。 
+2026-07-15 21:05:02.8736 |  INFO | Operation | 1 | [DB] 种子数据：权限项已插入。 
+2026-07-15 21:05:02.9100 |  INFO | Operation | 1 | [DB] 种子数据：角色权限映射已插入。 
+2026-07-15 21:05:02.9365 |  INFO | Operation | 1 | [DB] 种子数据：默认管理员 admin/123456 已创建。 
+2026-07-15 21:05:02.9365 |  INFO | Operation | 1 | [DB] 种子数据：默认报警定义已插入。 
+2026-07-15 21:05:02.9517 |  INFO | Operation | 1 | [DB] 种子数据：实时点位已插入。 
+2026-07-15 21:05:02.9517 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-15 21:05:14.4236 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-15 21:05:14.4236 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-15 21:05:14.8233 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-15 21:05:15.2225 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-15 22:16:48.9433 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-15 22:16:48.9763 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-15 22:16:49.5938 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-15 22:16:49.9688 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-15 22:16:49.9872 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-15 22:16:50.0030 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-15 22:16:50.0198 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-15 22:16:50.0493 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-15 22:16:50.0748 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-15 22:16:50.0912 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-15 22:16:50.1058 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-15 22:16:50.1226 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-15 22:16:50.1376 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-15 22:16:50.1376 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-15 22:16:50.1594 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-15 22:16:50.1778 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-15 22:16:50.1927 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-15 22:16:50.3709 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-15 22:16:57.8433 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-15 22:16:57.8433 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-15 22:16:58.2023 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-15 22:16:58.6711 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-15 22:17:49.1604 |  INFO | Operation | 1 | [系统] 系统退出 
+2026-07-15 22:36:10.2045 |  INFO | Operation | 1 | [启动] 应用配置加载完成。 
+2026-07-15 22:36:10.2177 |  INFO | Operation | 1 | [启动] NLog 配置完成。 
+2026-07-15 22:36:10.5672 |  INFO | Operation | 1 | [DB] 确认数据库存在: winforms_ai 
+2026-07-15 22:36:10.8109 |  INFO | Operation | 1 | [DB] 表已就绪: SysUser 
+2026-07-15 22:36:10.8246 |  INFO | Operation | 1 | [DB] 表已就绪: SysRole 
+2026-07-15 22:36:10.8246 |  INFO | Operation | 1 | [DB] 表已就绪: SysPermission 
+2026-07-15 22:36:10.8547 |  INFO | Operation | 1 | [DB] 表已就绪: SysRolePermission 
+2026-07-15 22:36:10.9015 |  INFO | Operation | 1 | [DB] 表已就绪: SysOperationLog 
+2026-07-15 22:36:10.9315 |  INFO | Operation | 1 | [DB] 表已就绪: SysExceptionLog 
+2026-07-15 22:36:10.9508 |  INFO | Operation | 1 | [DB] 表已就绪: PlcCommLog 
+2026-07-15 22:36:10.9724 |  INFO | Operation | 1 | [DB] 表已就绪: Recipe 
+2026-07-15 22:36:10.9904 |  INFO | Operation | 1 | [DB] 表已就绪: RecipeItem 
+2026-07-15 22:36:11.0065 |  INFO | Operation | 1 | [DB] 表已就绪: RealtimeData 
+2026-07-15 22:36:11.0237 |  INFO | Operation | 1 | [DB] 表已就绪: HistoryData 
+2026-07-15 22:36:11.0408 |  INFO | Operation | 1 | [DB] 表已就绪: ProductionDaily 
+2026-07-15 22:36:11.0568 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmDefinition 
+2026-07-15 22:36:11.0904 |  INFO | Operation | 1 | [DB] 表已就绪: AlarmRecord 
+2026-07-15 22:36:11.2877 |  INFO | Operation | 1 | [DB] 数据库初始化完成。 
+2026-07-15 22:36:14.1443 |  WARN | Operation | 1 | [登录] 密码错误: admin 
+2026-07-15 22:36:17.0610 |  WARN | Operation | 1 | [登录] 密码错误: admin 
+2026-07-15 22:36:22.4718 |  INFO | Operation | 1 | [权限] 用户 admin(管理员) 加载全部权限 14 项。 
+2026-07-15 22:36:22.4718 |  INFO | Operation | 1 | [登录] 用户 admin 登录成功 
+2026-07-15 22:36:22.8410 |  INFO | Operation | 1 | [启动] 用户 admin 登录成功，进入主界面。 
+2026-07-15 22:36:23.1541 |  INFO | Operation | 1 | [系统] 用户 admin 进入主界面 
+2026-07-15 22:37:41.9310 |  INFO | Operation | 1 | [系统] 系统退出 

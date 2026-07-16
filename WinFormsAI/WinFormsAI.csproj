@@ -1,0 +1,67 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>WinFormsAI</RootNamespace>
+    <AssemblyName>WinFormsAI</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <!-- HslCommunication 西门子S7通讯 -->
+  <ItemGroup>
+    <PackageReference Include="HslCommunication" Version="11.6.3" />
+  </ItemGroup>
+
+  <!-- SqlSugar ORM + MySQL 驱动 -->
+  <ItemGroup>
+    <PackageReference Include="SqlSugarCore" Version="5.1.4.186" />
+    <PackageReference Include="MySqlConnector" Version="2.3.7" />
+  </ItemGroup>
+
+  <!-- NLog 日志 -->
+  <ItemGroup>
+    <PackageReference Include="NLog" Version="5.3.4" />
+    <PackageReference Include="NLog.Database" Version="5.3.4" />
+  </ItemGroup>
+
+  <!-- SunnyUI 控件库 -->
+  <ItemGroup>
+    <PackageReference Include="SunnyUI" Version="3.8.0" />
+  </ItemGroup>
+
+  <!-- ScottPlot 实时曲线 -->
+  <ItemGroup>
+    <PackageReference Include="ScottPlot.WinForms" Version="5.0.46" />
+  </ItemGroup>
+
+  <!-- LiveCharts2 图表（看板，.NET 8 兼容版，对应原 LiveCharts.WinForms） -->
+  <ItemGroup>
+    <PackageReference Include="LiveChartsCore.SkiaSharpView.WinForms" Version="2.0.5" />
+  </ItemGroup>
+
+  <!-- NPOI Excel 导入导出 -->
+  <ItemGroup>
+    <PackageReference Include="NPOI" Version="2.7.2" />
+  </ItemGroup>
+
+  <!-- 配置文件读取 -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.1" />
+  </ItemGroup>
+
+  <!-- 配置文件 -->
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="nlog.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
